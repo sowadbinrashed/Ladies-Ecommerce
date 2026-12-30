@@ -1,0 +1,305 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 4%;
+    gap: 20px;
+    background: #080808;
+    border-bottom: 1px solid #333;
+}
+
+.logo {
+    color: #ff80ad;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+.logo small {
+    display: block;
+    color: white;
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ff4f91;
+}
+
+.search input {
+    width: 160px;
+    padding: 10px;
+    border: 1px solid #444;
+    border-radius: 20px;
+    outline: none;
+    color: white;
+    background: #222;
+}
+
+/* Hero */
+
+.hero {
+    min-height: 360px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+    background-size: cover;
+    background-position: center 35%;
+}
+
+.hero-content {
+    max-width: 440px;
+}
+
+.hero-content .tag {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 60px;
+    margin: 20px 0;
+    line-height: 1.1;
+}
+
+.hero h1 span {
+    color: #ff4f91;
+}
+
+.hero p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 13px 28px;
+    background: #ff4f91;
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #d92c70;
+}
+
+/* Categories */
+
+.categories {
+    padding: 30px 4%;
+    background: #f8f3f3;
+    color: #111;
+}
+
+.section-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.section-title span {
+    color: #ff4f91;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.category {
+    text-align: center;
+    text-decoration: none;
+    color: #111;
+    min-width: 0;
+}
+
+.category img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.category img:hover {
+    transform: translateY(-5px);
+}
+
+.category h3 {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.category p {
+    color: #666;
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+/* Products */
+
+.products {
+    padding: 40px 5%;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.product {
+    background: black;
+    border: 1px solid #292929;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: .3s;
+    min-width: 0;
+}
+
+.product:hover {
+   
+    transform: translateY(-4px);
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-info {
+    padding: 12px;
+}
+
+.product h3 {
+    font-size: 13px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.rating {
+    color: #ffd34e;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.price {
+    color: #ff80ad;
+    font-size: 15px;
+    margin-bottom: 14px;
+}
+
+.cart-btn {
+    display: block;
+    width: 100%;
+    padding: 10px 5px;
+    text-align: center;
+    color: blue;
+    text-decoration: none;
+    border: 1px solid blue;
+    border-radius: 5px;
+    font-size: 12px;
+    transition: .3s;
+}
+
+.cart-btn:hover {
+
+    color: white;
+}
+
+/* Collection */
+
+.collection {
+    margin: 0 5% 35px;
+    min-height: 190px;
+    display: flex;
+    align-items: center;
+    padding: 30px 6%;
+    border-radius: 8px;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,.25), rgba(0,0,0,.1)),
+       url("https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.collection h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+}
+
+.collection p {
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+/* Benefits */
+
+.benefits {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 30px 5%;
+    border-top: 1px solid white;
+    border-bottom: 1px solid  white;
+}
+
+.benefit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.benefit .symbol {
+    font-size: 30px;
+    color: #ff80ad;
+}
+
+.benefit h3 {
+    font-size: 14px;
+}
+
+.benefit p {
+    color: bisque;
+    font-size: 11px;
+    margin-top: 7px;
+}
+
